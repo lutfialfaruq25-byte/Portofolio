@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <!-- Link Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Link Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Vendor -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-md sticky-top">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand">PORT<em>FOLIO</em></a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" style="color: #666;">
+        <i class="bi bi-list" style="font-size:1.4rem"></i>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+        <ul class="navbar-nav gap-2">
+          <li class="nav-item">
+            <a href="#" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link">About</a>
+          </li>
+          <li class="nav-item">
+            <a href="#skill" class="nav-link">Skill</a>
+          </li>
+          <li class="nav-item">
+            <a href="#project" class="nav-link">Project</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-section py-5 px-4">
+    <div class="d-flex justify-content-between align-items-center gap-4 flex-wrap">
+      <div class="hero-text">
+        <div class="gold-badge mb-3">
+          <span class="gold-dot"></span> Open To Work
+        </div>
+        <div class="hero-name mb-3">Hello, I'm<br><em>M.Lutfi</em><br>Alfaruq.</div>
+        <p class="hero-desc">A vocational high school student majoring in Software Engineering, passionate about web development and design. Ready to create!</p>
+        <div class="d-flex gap-2 flex-wrap">
+          <a href="#project" class="btn btn-gold px-4 py-2 rounded-3">My Project</a>
+          <a href="recount_text.html" class="btn btn-outline-gold px-4 py-2 rounded-3">Recount Text</a>
+        </div>
+      </div>
+      <div class="photo-stack">
+        <div class="photo-bg"></div>
+        <div class="photo-frame">
+          <img src="asset/fotoku-removebg-preview.png" alt="">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me -->
+  <section class="port-section" id="about">
+    <div class="d-flex align-items-center mb-4">
+      <span class="sec-title">About <em>Me</em></span>
+    </div>
+    <div class="row g-3 mb-4">
+      <div class="col-4"><div class="stat-card"><div class="stat-num">3+</div><div class="stat-lbl">Years Learning</div></div></div>
+      <div class="col-4"><div class="stat-card"><div class="stat-num">5</div><div class="stat-lbl">Project Done</div></div></div>
+      <div class="col-4"><div class="stat-card"><div class="stat-num">5</div><div class="stat-lbl">My Skill</div></div></div>
+    </div>
+    <p class="port-desc">
+      My name is Muhammad Lutfi Alfaruq. I was born in Cabean Wetan on March 15, 2010. I’m currently studying at SMK Negeri Tengaran, majoring in Software Engineering (RPL). At school, I joined the OSIS organization. I like designing posters, and i usually create them using Figma.
+    </p>
+  </section>
+
+  <!-- My Skill -->
+  <section class="port-section" id="skill">
+    <div class="d-flex align-items-center mb-4">
+      <span class="sec-title">My <em>Skill</em></span>
+    </div>
+    <div class="d-flex flex-column gap-3">
+
+      <!-- Skill 1 -->
+      <div>
+        <div class="d-flex justify-content-between mb-1">
+          <span id="skill">HTML</span>
+          <span class="skill-pct">80%</span>
+        </div>
+        <div class="sk-track">
+          <div class="sk-fill" style="--w:80%"></div>
+        </div>
+      </div>
+      <!-- Skill 2 -->
+      <div>
+        <div class="d-flex justify-content-between mb-1">
+          <span id="skill">CSS</span>
+          <span class="skill-pct">75%</span>
+        </div>
+        <div class="sk-track">
+          <div class="sk-fill" style="--w:75%"></div>
+        </div>
+      </div>
+      <!-- Skill 3 -->
+      <div>
+        <div class="d-flex justify-content-between mb-1">
+          <span id="skill">Java Script</span>
+          <span class="skill-pct">40%</span>
+        </div>
+        <div class="sk-track">
+          <div class="sk-fill" style="--w:40%"></div>
+        </div>
+      </div>
+      <!-- Skill 4 -->
+      <div>
+        <div class="d-flex justify-content-between mb-1">
+          <span id="skill">Bootstrap</span>
+          <span class="skill-pct">50%</span>
+        </div>
+        <div class="sk-track">
+          <div class="sk-fill" style="--w:50%"></div>
+        </div>
+      </div>
+      <!-- Skill 5 -->
+      <div>
+        <div class="d-flex justify-content-between mb-1">
+          <span id="skill">Desain</span>
+          <span class="skill-pct">70%</span>
+        </div>
+        <div class="sk-track">
+          <div class="sk-fill" style="--w:70%"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- My Project -->
+  <section class="port-section" id="project">
+    <div class="text-center mb-4">
+      <div class="fw-bold mt-2" id="portofolio">My <em>Project</em></div>
+      <div id="some">Some of my completed projects</div>
+    </div>
+
+    <!-- Kartu Atas -->
+    <div class="row g-3 justify-content-center">
+
+      <!-- Kartu 1 -->
+      <div class="col-6 col-md-4">
+        <div class="gcard">
+          <div class="gcard-thumb">
+            <img class="gcard-img" src="asset/Screenshot (110).png" alt="Website 1"/>
+            <div class="gcard-placeholder">
+              <span id="bingkai">🖼️</span>
+              <span id="text-bingkai">Tambahkan foto</span>
+            </div>
+          </div>
+          <div class="p-2">
+            <div class="d-flex gap-1 flex-wrap mb-1">
+              <span class="gtag">HTML</span>
+              <span class="gtag">CSS</span>
+              
+            </div>
+            <div class="fw-bold mb-1" id="website">Website 1</div>
+            <div class="mb-1" id="website2">Semester Project Website</div>
+            <a class="gcard-link" id="view" href="https://lutfialfaruq25-byte.github.io/websitepvl/">View Project →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kartu 2 -->
+      <div class="col-6 col-md-4">
+        <div class="gcard">
+          <div class="gcard-thumb">
+            <img class="gcard-img" src="asset/Screenshot (106).png" alt="Website 2"/>
+            <div class="gcard-placeholder">
+              <span id="bingkai">🖼️</span>
+              <span id="text-bingkai">Tambahkan foto</span>
+            </div>
+          </div>
+          <div class="p-2">
+            <div class="d-flex gap-1 flex-wrap mb-1">
+              <span class="gtag">HTML</span>
+              <span class="gtag">CSS</span>
+              <span class="gtag">BOOTSTRAP</span>
+            </div>
+            <div class="fw-bold mb-1" id="website">Website 2</div>
+            <div class="mb-1" id="website2">School Website</div>
+            <a class="gcard-link" id="view" href="https://lutfialfaruq25-byte.github.io/LandingPage-Sekolah/">View Project →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kartu 3 -->
+      <div class="col-6 col-md-4">
+        <div class="gcard">
+          <div class="gcard-thumb">
+            <img class="gcard-img" src="asset/Screenshot (107).png" alt="Website 3"/>
+            <div class="gcard-placeholder">
+              <span id="bingkai">🖼️</span>
+              <span id="text-bingkai">Tambahkan foto</span>
+            </div>
+          </div>
+          <div class="p-2">
+            <div class="d-flex gap-1 flex-wrap mb-1">
+              <span class="gtag">HTML</span>
+              <span class="gtag">CSS</span>
+              <span class="gtag">BOOTSTRAP</span>
+              <span class="gtag">JS</span>
+            </div>
+            <div class="fw-bold mb-1" id="website">Website 3</div>
+            <div class="mb-1" id="website2">Environment Website</div>
+            <a class="gcard-link" id="view" href="https://lutfialfaruq25-byte.github.io/Environment/">View Project →</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Kartu Bawah -->
+    <div class="row g-3 justify-content-center mt-0">
+
+      <!-- Kartu 4 -->
+      <div class="col-6 col-md-4">
+        <div class="gcard">
+          <div class="gcard-thumb">
+            <img class="gcard-img" src="asset/Screenshot (108).png" alt="Website 4"/>
+            <div class="gcard-placeholder">
+              <span id="bingkai">🖼️</span>
+              <span id="text-bingkai">Tambahkan foto</span>
+            </div>
+          </div>
+          <div class="p-2">
+            <div class="d-flex gap-1 flex-wrap mb-1">
+              <span class="gtag">JS</span>
+              <span class="gtag">Bootstrap</span>
+            </div>
+            <div class="fw-bold mb-1" id="website">Website 4</div>
+            <div class="mb-1" id="website2">Reference Website</div>
+            <a class="gcard-link" id="view" href="https://lutfialfaruq25-byte.github.io/Reference/">View Project →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kartu 5 -->
+      <div class="col-6 col-md-4">
+        <div class="gcard">
+          <div class="gcard-thumb">
+            <img class="gcard-img" src="asset/Screenshot (109).png" alt="Website 5"/>
+            <div class="gcard-placeholder">
+              <span id="bingkai">🖼️</span>
+              <span id="text-bingkai">Tambahkan foto</span>
+            </div>
+          </div>
+          <div class="p-2">
+            <div class="d-flex gap-1 flex-wrap mb-1">
+              <span class="gtag">React</span>
+              <span class="gtag">CSS</span>
+            </div>
+            <div class="fw-bold mb-1" id="website">Website 5</div>
+            <div class="mb-1" id="website2">Furniture Website</div>
+            <a class="gcard-link" id="view" href="https://lutfialfaruq25-byte.github.io/Furniture/">View Project →</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="port-section" id="contact">
+    <div class="d-flex align-items-center mb-4">
+      <span class="sec-title">My <em>Contact</em></span>
+    </div>
+    <div class="row g-4 align-items-start">
+
+      <!-- Teks Kanan -->
+      <div class="col-12 col-md-5" id="left-info">
+        <div class="contact-tagline mb-3">Let's <em>Work</em><br>Together!</div>
+        <p class="mb-4" id="contact-text">
+          Have a project in mind or want to collaborate? Feel free to send me a message — I'd love to hear from you.
+        </p>
+        <div class="d-flex flex-column gap-3">
+          <div class="d-flex align-items-start gap-3">
+            <div class="ci-icon">✉️</div>
+            <div>
+              <div class="ci-label">Email</div>
+              <div class="ci-val">lutfi@gmail.com</div>
+            </div>
+          </div>
+          <div class="d-flex align-items-start gap-3">
+            <div class="ci-icon">📱</div>
+            <div>
+              <div class="ci-label">WhatsApp</div>
+              <div class="ci-val">+62 857 654 321</div>
+            </div>
+          </div>
+          <div class="d-flex align-items-start gap-3">
+            <div class="ci-icon">📍</div>
+            <div>
+              <div class="ci-label">Address</div>
+              <div class="ci-val">Karangduren, Jawa Tengah <br>Indonesia</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kotak Kiri -->
+      <div class="col-12 col-md-7">
+        <div class="form-card">
+          <div class="row g-3 mb-3">
+            <div class="col-6">
+              <label class="form-label">Full Name</label>
+              <input type="text" id="input-name" class="form-control" placeholder="Your name">
+            </div>
+            <div class="col-6">
+              <label class="form-label">Phone Number</label>
+              <input type="text" id="input-phone" class="form-control" placeholder="+62...">
+            </div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Email Address</label>
+            <input type="email" id="input-email" class="form-control" placeholder="your@gmail.com">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" id="input-message" rows="4" placeholder="Tell me about your project..."></textarea>
+          </div>
+          <button id="btn-send" class="btn btn-send" onclick="sendMessage()">Send Message →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer pt-4 pb-3 px-4">
+    <div class="row g-4 pb-4 border-bottom footer-divider">
+
+      <!-- Brand -->
+      <div class="col-2 col-md-4">
+        <div class="footer-logo mb-2">PORT<em>FOLIO</em></div>
+        <p id="footer-text">Building Clean, purposeful website with passion and care.</p>
+      </div>
+
+      <!-- Navigate -->
+      <div class="col-6 col-md-2">
+        <div class="footer-col-title">Navigate</div>
+        <a class="footer-link" href="index.html#">Home</a>
+        <a class="footer-link" href="index.html#about">About</a>
+        <a class="footer-link" href="index.html#skill">Skill</a>
+        <a class="footer-link" href="index.html#project">Project</a>
+        <a class="footer-link" href="index.html#contact">Contact</a>
+      </div>
+
+      <!-- More -->
+      <div class="col-6 col-md-2">
+        <div class="footer-col-title">More</div>
+        <a class="footer-link" href="recount_text.html">Recount Text</a>
+      </div>
+
+      <!-- Social -->
+      <div class="col-12 col-md-4">
+        <div class="footer-col-title">Social</div>
+        <div class="d-flex gap-2">
+          <a href="https://www.instagram.com/lutfi_alfrq?igsh=MWI3ZDJoMWZmNWoyZw==" class="social-btn">
+            <i class="bi bi-instagram"></i>
+          </a>
+          <a href="" class="social-btn">
+            <i class="bi bi-whatsapp"></i>
+          </a>
+          <a href="https://www.tiktok.com/@lah_terus_py?_r=1&_t=ZS-96PcVzFFKoG" class="social-btn">
+            <i class="bi bi-tiktok"></i>
+          </a>
+          
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 pt-3">
+      <div class="footer-copy">© 2025 <span>M. Lutfi Alfaruq</span>. All Rights reserved.</div>
+      <div class="footer-rights">Made with passion ✦ Jawa Tengah, Indonesia</div>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+  
+</body>
+</html>
